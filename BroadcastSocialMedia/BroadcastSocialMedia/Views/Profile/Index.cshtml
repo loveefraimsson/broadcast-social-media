@@ -7,4 +7,16 @@
         <input type="text" name="Name" value="@Model.Name" placeholder="Name" />
         <input type="submit" value="Save" />
     </form>
+
+    <img src="~/profileImages/@Model.ProfileImageFilePath" width="200px" />
+
+    <form action="/Profile/UpdateProfileImage" method="post" enctype="multipart/form-data">
+
+        <label asp-for="ProfileImageFilePath">Profile Image</label>
+        <input type="file" asp-for="ProfileImageFilePath" />
+        <span asp-validation-for="ProfileImageFilePath"></span>
+
+        <input type="submit" value="Upload" />
+    </form>
+
 </section>

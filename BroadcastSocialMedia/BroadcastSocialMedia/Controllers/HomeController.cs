@@ -45,9 +45,12 @@ namespace BroadcastSocialMedia.Controllers
                 .OrderByDescending(b => b.Published)
                 .ToListAsync();
 
+            var profileImage = user.ProfileImage;
+
             var viewModel = new HomeIndexViewModel()
             {
-                Broadcasts = broadcasts
+                Broadcasts = broadcasts,
+                ProfileImage = profileImage,
             };
 
             return View(viewModel);

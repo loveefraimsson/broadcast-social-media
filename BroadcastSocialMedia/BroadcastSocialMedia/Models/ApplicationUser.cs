@@ -12,5 +12,6 @@ namespace BroadcastSocialMedia.Models
 
         // Users who listen to the application user
         public ICollection<ApplicationUser> Listeners { get; set; } = new List<ApplicationUser>();
+        public string? ProfileImage {  get; set; }
     }
 }
